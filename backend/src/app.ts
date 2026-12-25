@@ -1,7 +1,12 @@
 import cors from 'cors';
 import express from 'express';
 import { rateLimit } from 'express-rate-limit';
-import helmet from 'helmet';
+import helmetModule from 'helmet';
+const helmet = (
+  typeof helmetModule === 'function'
+    ? helmetModule
+    : (helmetModule as unknown as { default: typeof helmetModule }).default
+) as unknown as (options?: Record<string, unknown>) => express.RequestHandler;
 import { config } from './config.js';
 import { handleMcpHttpRequest } from './mcp/server.js';
 import { errorHandler } from './middleware/errorHandler.js';

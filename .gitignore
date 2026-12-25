@@ -33,4 +33,6 @@ backend/evals/last-run.json
 # IDE
 .vscode/
 .idea/
+.vercel/
+
 .neon
