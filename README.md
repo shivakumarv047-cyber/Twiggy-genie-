@@ -6,7 +6,7 @@ An AI-powered food ordering app for 6 Indian cities (**Bengaluru, Mumbai, Delhi,
 
 - **Frontend URL:** TODO
 - **MCP Server URL (`/mcp`):** TODO
-- **GitHub Repository:** TODO
+- **GitHub Repository:** https://github.com/shivakumarv047-cyber/Twiggy-genie-
 
 ---
 
